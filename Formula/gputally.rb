@@ -1,8 +1,8 @@
 class Gputally < Formula
   desc "Menu bar app that shows your GPU usage on Slurm supercomputers"
   homepage "https://github.com/dritoshi/GPUTally"
-  url "https://github.com/dritoshi/GPUTally/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "105ea6e80df97cbad96e5605be6b9e4abf8ad8d0f424da8ad2a5c397d3907b00"
+  url "https://github.com/dritoshi/GPUTally/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "b97e1dcda67eaa607e748a1c547a19b8dde7a8495c976224e45447006a4b2be1"
   license "MIT"
   head "https://github.com/dritoshi/GPUTally.git", branch: "main"
 
