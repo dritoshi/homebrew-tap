@@ -1,8 +1,8 @@
 class Gputally < Formula
   desc "Menu bar app that shows your GPU usage on Slurm supercomputers"
   homepage "https://github.com/dritoshi/GPUTally"
-  url "https://github.com/dritoshi/GPUTally/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "b97e1dcda67eaa607e748a1c547a19b8dde7a8495c976224e45447006a4b2be1"
+  url "https://github.com/dritoshi/GPUTally/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "6a9551f934e5208d82369ffc4e1d2db88d3d2521fc2d99ab22697bcd799f87bc"
   license "MIT"
   head "https://github.com/dritoshi/GPUTally.git", branch: "main"
 
@@ -27,7 +27,7 @@ class Gputally < Formula
       To open it from the Applications folder as well:
         ln -s "#{opt_prefix}/GPUTally.app" /Applications/
 
-      After an upgrade, quit GPUTally and open it again.
+      After an upgrade, run gputally again. The old version quits by itself.
     EOS
   end
 
